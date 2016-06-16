@@ -1,4 +1,4 @@
-public static int pairs(int num_k, String elements) {
+	public static int pairs(int num_k, String elements) {
 		// 문제의 의미는 "입력받은 N개의 숫자들의 각각의 차가 K인 개수를 구한다."와 같다.
 		// 1. 검색 속도를 높이기 위해 이진 트리에 비교할 요소들을 추가한다.
 		// 2. 이진 트리에 추가한 요소들의 차가 나올 수 있게 하는 값이 이진 트리에 있는 지 선형 검색한다.
